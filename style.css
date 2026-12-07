@@ -26,3 +26,12 @@ li { display: flex; justify-content: space-between; align-items: center; gap: .7
 :focus-visible { outline: 3px solid #92def0; outline-offset: 3px; }
 footer { margin-top: 2rem; border-top: 1px solid #554b4d; }
 @media (min-width: 40rem) { main { padding: 2rem; } }
+.guides { margin-top: 2rem; }
+.guides li { padding-block: .35rem; }
+.guides li span { color: var(--muted); }
+.guide-link { display: inline-flex; min-height: 44px; align-items: center; }
+.editorial nav { margin-bottom: .65rem; }
+.editorial section { max-width: 68ch; margin-top: 1.65rem; }
+.editorial h2 { line-height: 1.2; margin-bottom: .4rem; }
+.editorial section p { margin: .4rem 0 .75rem; }
+.editorial h1 { overflow-wrap: anywhere; }

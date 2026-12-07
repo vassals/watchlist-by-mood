@@ -7,3 +7,5 @@ The recommendations are an editorial starter list, not a streaming-availability 
 The **Five in Focus** December 2026 edition adds five standalone spoiler-free guides, with dated chart citations and links to official viewing information.
 
 Serve the folder locally with `python3 -m http.server 8000`, then open `http://localhost:8000`. Run the catalog and filter tests with `node --test`.
+
+More tools: [Movie Night Tiebreaker](https://vassals.github.io/movie-night-tiebreaker/) and [Anime First Episode](https://vassals.github.io/anime-first-episode/).

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pick tonight’s film, series, or anime by mood, without spoilers. Save a shortlist in your browser.">
+<title>Watchlist by Mood</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">THE EVENING EDIT</p>
+    <h1>Watchlist by Mood</h1>
+    <p class="lede">Cozy, tense, or somewhere far away? Pick the kind of night you want, then choose a film, series, or anime without reading spoilers.</p>
+    <button id="pick" type="button">Pick one for me</button>
+    <p id="chosen" class="result" role="status"></p>
+  </header>
+  <section aria-labelledby="browse-title">
+    <h2 id="browse-title">Find your next watch</h2>
+    <div class="filters">
+      <label>Mood <select id="mood"><option value="">Any mood</option><option>Cozy</option><option>Tense</option><option>Transportive</option></select></label>
+      <label>Format <select id="format"><option value="">Any format</option><option>Film</option><option>Series</option><option>Anime</option></select></label>
+      <label class="saved"><input id="saved" type="checkbox"> Saved only</label>
+    </div>
+    <p id="count" role="status"></p>
+    <ul id="titles"></ul>
+    <noscript><p>Enable JavaScript to filter the picks, or start with My Neighbor Totoro for a cozy night, Slow Horses for tension, or Interstellar for a change of scene.</p></noscript>
+  </section>
+  <footer><p>Made by <a href="https://addictin.online/">Addictin</a>. Links open title information; streaming availability can vary. Your shortlist stays in this browser.</p></footer>
+</main>
+<template id="card">
+  <li><div><p class="tag"></p><h3><a></a></h3><p class="why"></p></div><button class="save" type="button"></button></li>
+</template>
+</body>
+</html>
